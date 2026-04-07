@@ -1,0 +1,4 @@
+baseURL = "https://example.netlify.app/"
+locale = "en-us"
+title = "Phoenix IT Solutions"
+theme = "ananke"
