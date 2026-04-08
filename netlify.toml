@@ -1,0 +1,10 @@
+# TOML
+[build]
+command = "hugo"
+publish = "public"
+
+[context.production.environment]
+HUGO_VERSION = "0.115.0"
+HUGO_ENV = "production"
+
+
