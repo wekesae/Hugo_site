@@ -1,4 +1,0 @@
-baseURL = "https://example.netlify.app/"
-locale = "en-us"
-title = "Phoenix IT Solutions"
-theme = "github.com/budparr/gohugo-theme-anankeclear"
